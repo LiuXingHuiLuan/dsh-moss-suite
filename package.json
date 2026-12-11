@@ -1,0 +1,40 @@
+{
+  "name": "dsh-moss-suite",
+  "version": "0.1.0",
+  "description": "DSH plugin exposing MOSS-Image generation on a local ComfyUI as moss_* tools: status, models, text-to-image, reference-image editing, layout-pinned text and depth/colour/tile control. The ComfyUI workflow graph lives in scripts/moss-gen.ps1; this package is the wrapper (argument validation, background jobs with progress, output collection).",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "moss",
+    "moss-image",
+    "comfyui",
+    "text-rendering",
+    "layout"
+  ],
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "lib/",
+    "cordis.patch.yml",
+    "scripts/",
+    "docs/",
+    "examples/",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "scan:sensitive": "echo \"run: pwsh -File tools/oss-scan.ps1 -Path .\""
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

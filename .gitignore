@@ -1,0 +1,42 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# local recipe overlay — never commit your own tuning
+# (examples/ keeps a placeholder copy so the format is documented)
+/recipes.local.json
+!examples/recipes.local.json
+
+# generated output
+MOSS-Picture/
+output/
+*.png
+!examples/**/*.png
+
+# local references and staged inputs
+ref/
+input/
+*.webp
+*.jpg
+*.jpeg
+
+# logs and temp
+*.log
+*.err.log
+_tmp/
+tmp/
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# editor
+.vscode/
+.idea/
+*.swp
+
+# local backups
+*.bak
+*.bak-*
+*.orig

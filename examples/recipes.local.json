@@ -1,0 +1,9 @@
+{
+  "_comment": "复制成仓库根目录的 recipes.local.json 后生效（该文件已在 .gitignore 里）。只在命令行没传对应参数时才用这里的值，显式参数永远优先。",
+  "Steps": 32,
+  "Cfg": 2.8,
+  "Sampler": "euler",
+  "Scheduler": "normal",
+  "Negative": "worst quality, bad anatomy, extra fingers, deformed hands, fused fingers, extra limbs, watermark, signature, text, jpeg artifact",
+  "LoraChain": ["your-style.safetensors:0.7", "your-detail.safetensors:-0.3"]
+}

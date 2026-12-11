@@ -1,0 +1,7 @@
+# dsh-moss-suite bundle layer.
+#
+# Mounts the MOSS-Image tool set (moss_status / moss_models / moss_gen /
+# moss_edit / moss_stop) over the MOSS scripts in ./scripts.
+- insert:
+    - id: moss-suite
+      name: dsh-moss-suite

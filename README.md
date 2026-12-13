@@ -246,7 +246,7 @@ pinned-text 的完整例子见 `examples/layout-poster.json`。
 | 中文提示词变成一堆 `?` | PowerShell 5.1 把字符串 body 按 ISO-8859-1 编码。脚本已用 `[System.Text.Encoding]::UTF8.GetBytes()` 显式发字节——自己新写提交代码时照抄这一行 |
 | 8 步 DMD 配 25 步 tile / 控制 → 满幅半调网格 | DMD 是 8 步蒸馏；控制档由脚本自动不挂 LoRA，自己改图也要遵守 |
 | 图生图加不出新元素 | denoise 太低（<0.5）。要凭空长东西用 0.55–0.65，或者改用 t2i + layout |
-| `-DepthMap` 和 `-ColorMap` 一起给，色图没生效 | 两个映射必须各自一个 `LoadImage`；脚本已分开接线，自己改节点图别合并 |
+| `-DepthMap` 和 `-ColorMap` 一起给，后者不生效 | 两个映射必须各自一个 `LoadImage`；脚本已分开接线，自己改节点图别合并 |
 | tool 里所有调用都报「找不到脚本」 | `workspaceDir` / `scriptPath` 没指到 `moss-gen.ps1` |
 | 改了 JS 源码不生效 | 宿主在挂载时 import 一次，ESM 缓存进程内有效——重启桌面版 |
 
